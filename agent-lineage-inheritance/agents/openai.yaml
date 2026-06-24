@@ -1,0 +1,8 @@
+interface:
+  display_name: "角色世代传承"
+  short_description: "多线程角色交接、传授与知识沉淀"
+  default_prompt: "Use $agent-lineage-inheritance to initialize role generations, transfer knowledge, and audit inherited project decisions."
+
+policy:
+  allow_implicit_invocation: true
+
